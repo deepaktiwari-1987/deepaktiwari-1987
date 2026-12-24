@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c7da0&height=200&section=header&text=Deepak%20Tiwari&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Associate%20Principal%20Engineer%20%7C%20AI%20%26%20Enterprise%20Architecture&descAlignY=58&descSize=17" width="100%" alt="Deepak Tiwari - Associate Principal Engineer, AI and Enterprise Architecture" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c7da0&height=200&section=header&text=Deepak%20Tiwari&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Associate%20Principal%20Engineer%20%7C%20AI%20and%20Enterprise%20Architecture&descAlignY=58&descSize=17" width="100%" alt="Deepak Tiwari - Associate Principal Engineer, AI and Enterprise Architecture" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/deepak-tiwari-b9954a37/)
 ![Experience](https://img.shields.io/badge/Experience-15%2B_years-2c7da0?style=flat)
