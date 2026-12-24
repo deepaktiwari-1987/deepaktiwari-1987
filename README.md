@@ -16,10 +16,9 @@
 const deepak = {
   role: "Agentic AI & Full-Stack Architect",
   experience: "14+ years",
-  ai: ["LangChain", "LangGraph", "LangSmith", "LiteLLM", "RAG"],
+  ai: ["LangChain", "LangGraph", "LangSmith", "LiteLLM", "RAG", "Agent orchestration", "Tracing and evals", "Guardrails"],
   core: ["React", "TypeScript", "Node.js", "NestJS", "PHP", "MySQL"],
   building: ["Text-to-SQL assistants", "RAG over company documents"],
-  exploring: ["Agent orchestration", "Tracing and evals", "Guardrails"],
 };
 ```
 
